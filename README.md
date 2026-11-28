@@ -15,6 +15,12 @@
 
 ---
 
+## Projects
+
+- 💬 **[No Cap 영어 슬랭 사전](https://hyonnnnnn.github.io/no-cap/)** — an English slang dictionary for Korean speakers (meanings and example sentences, updated twice a week) · [source](https://github.com/hyonnnnnn/no-cap)
+
+---
+
 ## Skills & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
