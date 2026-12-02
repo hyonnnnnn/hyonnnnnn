@@ -17,7 +17,7 @@
 
 ## Projects
 
-- 💬 **[No Cap 영어 슬랭 사전](https://hyonnnnnn.github.io/no-cap/)** — an English slang dictionary for Korean speakers (meanings and example sentences, updated twice a week) · [source](https://github.com/hyonnnnnn/no-cap)
+- 💬 **[노캡사전](https://hyonnnnnn.github.io/no-cap/)** — an English slang dictionary for Korean speakers (meanings and example sentences, updated twice a week) · [source](https://github.com/hyonnnnnn/no-cap)
 
 ---
 
